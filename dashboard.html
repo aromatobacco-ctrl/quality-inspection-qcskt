@@ -889,7 +889,7 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
                     </div>
                     <h3 id="overviewSamplingTitle" class="mt-3 text-xs font-bold text-purple-300">Status Sampling Giling Gunting</h3>
                     <div id="overviewSamplingStatus" class="mt-2 text-2xl font-black text-white">0/72</div>
-                    <p id="overviewSamplingCaption" class="mt-1 text-[10px] text-slate-400">07.00–15.00 per jam · opsional</p>
+                    <p id="overviewSamplingCaption" class="mt-1 text-[10px] text-slate-400">07.00–15.00 per jam</p>
                 </div>
             </div>
 
@@ -977,7 +977,7 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
                     </div>
                     <div>
                         <label class="block text-purple-300 font-medium mb-1">Sampling Ke</label>
-                        <select id="filterSampling" onchange="applyFilters()" class="w-full bg-purple-950 border border-purple-700/80 rounded-xl px-2.5 py-1.5 text-white focus:outline-none focus:border-purple-400"><option value="ALL">Semua Jam (opsional)</option><option value="5">07.00 — opsional</option><option value="1">08.00 — opsional</option><option value="6">09.00 — opsional</option><option value="2">10.00 — opsional</option><option value="7">11.00 — opsional</option><option value="8">12.00 — opsional</option><option value="3">13.00 — opsional</option><option value="9">14.00 — opsional</option><option value="4">15.00 (Lembur) — opsional</option></select>
+                        <select id="filterSampling" onchange="applyFilters()" class="w-full bg-purple-950 border border-purple-700/80 rounded-xl px-2.5 py-1.5 text-white focus:outline-none focus:border-purple-400"><option value="ALL">Semua Jam</option><option value="5">07.00</option><option value="1">08.00</option><option value="6">09.00</option><option value="2">10.00</option><option value="7">11.00</option><option value="8">12.00</option><option value="3">13.00</option><option value="9">14.00</option><option value="4">15.00</option></select>
                     </div>
                     <div>
                         <label class="block text-purple-300 font-medium mb-1">Inspector</label>
@@ -995,7 +995,7 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
             <div class="bg-gradient-to-r from-purple-950 via-purple-900 to-purple-950 border border-purple-800/80 rounded-2xl p-4 shadow-md flex flex-col md:flex-row items-center justify-between gap-4">
                 <div class="space-y-1 w-full md:w-auto">
                     <div class="flex items-center gap-2">
-                        <span id="gilingCompletenessTitle" class="text-xs font-bold uppercase tracking-wider text-purple-200">Sampling Per Jam — Opsional</span>
+                        <span id="gilingCompletenessTitle" class="text-xs font-bold uppercase tracking-wider text-purple-200">Sampling Per Jam</span>
                         <span id="completenessBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-purple-800 text-purple-200 border border-purple-600">0 sampling terdata</span>
                     </div>
                     <p id="gilingCompletenessCaption" class="text-xs text-slate-400">07.00–15.00 per jam. Isi hanya jam yang dilakukan.</p>
@@ -1027,7 +1027,7 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
                         <span id="kpiKelompokDone" class="text-2xl font-black text-emerald-400">0</span>
                         <span id="kpiPeriodStatusSuffix" class="text-xs text-slate-400">Kelompok</span>
                     </div>
-                    <span id="kpiKelompokPending" class="text-[10px] text-amber-300 mt-1">Seluruh jam sampling opsional</span>
+                    <span id="kpiKelompokPending" class="text-[10px] text-amber-300 mt-1">Mengikuti data yang diinput</span>
                 </div>
 
                 <!-- KPI 3: Overall In-Spec & Out-Spec -->
@@ -1653,12 +1653,12 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
             </div>
         </section>
 
-        <!-- APP_VERSION: v34 | LAST_UPDATE: 1 Desember 2026 -->
+        <!-- APP_VERSION: v35 | LAST_UPDATE: 1 Desember 2026 -->
         
     </main>
 
     <footer id="dashboardFooter" aria-label="Informasi dashboard">
-        <div class="footer-inner"><span>PT Aroma Tobacco Internasional · Quality Monitoring SKT</span><span><strong>Developed @MT2026</strong> · Version: <strong>v34</strong> · 1 Desember 2026</span></div>
+        <div class="footer-inner"><span>PT Aroma Tobacco Internasional · Quality Monitoring SKT</span><span><strong>Developed @MT2026</strong> · Version: <strong>v35</strong> · 1 Desember 2026</span></div>
     </footer>
 
     <!-- ==================== MODAL EDIT BERAT SAMPLING ==================== -->
@@ -1736,7 +1736,7 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
                     </div>
                     <div>
                         <label class="block text-purple-300 font-medium mb-1">Sampling Ke & Waktu</label>
-                        <select id="inputSampling" required class="w-full bg-purple-950 border border-purple-700 rounded-xl px-3 py-2 text-white focus:outline-none focus:border-purple-400"><option value="">Pilih jam sampling</option><option value="5">07.00 — opsional</option><option value="1">08.00 — opsional</option><option value="6">09.00 — opsional</option><option value="2">10.00 — opsional</option><option value="7">11.00 — opsional</option><option value="8">12.00 — opsional</option><option value="3">13.00 — opsional</option><option value="9">14.00 — opsional</option><option value="4">15.00 (Lembur) — opsional</option></select>
+                        <select id="inputSampling" required class="w-full bg-purple-950 border border-purple-700 rounded-xl px-3 py-2 text-white focus:outline-none focus:border-purple-400"><option value="">Pilih jam sampling</option><option value="5">07.00</option><option value="1">08.00</option><option value="6">09.00</option><option value="2">10.00</option><option value="7">11.00</option><option value="8">12.00</option><option value="3">13.00</option><option value="9">14.00</option><option value="4">15.00</option></select>
                     </div>
                     <div>
                         <label class="block text-purple-300 font-medium mb-1">Jumlah Sampel (Batang)</label>
@@ -2089,7 +2089,14 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
         ]);
         function gilingSamplingLabel(number) {
             const slot = GILING_HOURLY_SLOTS.find(slot => slot.id === Number(number));
-            return slot ? slot.time.replace(':','.') + (slot.id === 4 ? ' (Lembur)' : '') : `Sampling ${number}`;
+            return slot ? slot.time.replace(':','.') : `Sampling ${number}`;
+        }
+        function samplingActivity(records) {
+            return {
+                count: records.length,
+                days: new Set(records.map(item=>item.date)).size,
+                groups: new Set(records.map(item=>JSON.stringify([recordBrak(item,'giling'),String(item.kelompok || '').trim()]))).size
+            };
         }
         function gilingSamplingNumbers() { return GILING_HOURLY_SLOTS.map(slot=>slot.id); }
         function packTimeLabel(time) { return time === '15:00' ? '15.00 (Lembur)' : time; }
@@ -2701,8 +2708,8 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
                 const pack=all.filter(r=>PACK_STATION_KEYS.includes(r.station));const p=guestRatio(pack.filter(r=>r.metric!=='records'));
                 guestText('overviewPackCount',metricCount(pack,'records'));guestText('overviewPackScore',guestPct(p));guestText('overviewPackOut','Out: '+guestPct(p===null?null:100-p));
                 [['RECEIVING','Receiving'],['USAGE','Usage']].forEach(([s,id])=>{const mc=all.filter(r=>r.station===s&&r.metric==='mc');guestText('overview'+id+'Count',guestNumber(mc,'denominator'));guestText('overview'+id+'Score',guestPct(guestRatio(mc,1)));});
-                guestText('overviewSamplingStatus',n+' sampling');guestText('overviewSamplingPercent','Opsional');
-                guestText('overviewSamplingCaption',`${range.start} – ${range.end} · semua jam opsional`);
+                guestText('overviewSamplingStatus',n+' sampling');guestText('overviewSamplingPercent','Terdata');
+                guestText('overviewSamplingCaption',`${range.start} – ${range.end} · data sesuai periode`);
                 return;
             }
             if(station==='giling') {
@@ -2712,9 +2719,9 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
                 [['Overall','overall'],['Visual','visual'],['Physical','physical']].forEach(([id,key])=>{const pct=stats[key+'InSpecPct'];guestText('kpi'+id+'In',guestPct(pct));colorQualityPercent('kpi'+id+'In',pct);guestText('kpi'+id+'Out','Out: '+guestPct(pct===null?null:100-pct));applyKpiColor('kpi'+id+'Badge',pct||0);});
                 weights(filtered,'kpi');
                 const n=metricCount(rows,'records');
-                guestText('completenessBadge',`${n} sampling terdata`);guestText('completenessPercent','Opsional');
-                guestText('gilingCompletenessCaption',`${range.start} – ${range.end} · semua jam opsional`);
-                guestText('kpiPeriodStatusLabel','Jumlah Sampling');guestText('kpiKelompokDone',n);guestText('kpiPeriodStatusSuffix','sampling');guestText('kpiKelompokPending','Seluruh jam sampling opsional');
+                guestText('completenessBadge',`${n} sampling terdata`);guestText('completenessPercent','Terdata');
+                guestText('gilingCompletenessCaption',`${range.start} – ${range.end} · data sesuai periode`);
+                guestText('kpiPeriodStatusLabel','Jumlah Sampling');guestText('kpiKelompokDone',n);guestText('kpiPeriodStatusSuffix','sampling');guestText('kpiKelompokPending','Mengikuti data yang diinput');
                 // Reuse the exact existing parameter bar and category donut renderers.
                 renderCharts({...stats,visualInSpecPct:stats.visualInSpecPct||0,physicalInSpecPct:stats.physicalInSpecPct||0});
                 guestText('labelVisualInSpec',guestPct(stats.visualInSpecPct));guestText('labelPhysicalInSpec',guestPct(stats.physicalInSpecPct));colorQualityPercent('labelVisualInSpec',stats.visualInSpecPct);colorQualityPercent('labelPhysicalInSpec',stats.physicalInSpecPct);
@@ -3926,9 +3933,9 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
             document.getElementById('overviewUsageScore').innerText = usageAverage === null ? '—' : `${usageAverage.toFixed(2)}%`;
             document.getElementById('overviewSamplingStatus').innerText = `${gilingData.length} sampling`;
             document.getElementById('overviewSamplingTitle').innerText = 'Sampling Giling Gunting Terdata';
-            document.getElementById('overviewSamplingCaption').innerText = `${range.start} s/d ${range.end} · 07.00–15.00 per jam · seluruhnya opsional`;
+            document.getElementById('overviewSamplingCaption').innerText = `${range.start} s/d ${range.end} · 07.00–15.00 per jam`;
             const samplingPercentEl = document.getElementById('overviewSamplingPercent');
-            samplingPercentEl.innerText = 'Opsional';
+            samplingPercentEl.innerText = 'Terdata';
             samplingPercentEl.className = 'text-xs font-black text-purple-300';
         }
 
@@ -5192,26 +5199,19 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
             applyKpiColor('kpiVisualBadge', agg.visualInSpecPct);
             applyKpiColor('kpiPhysicalBadge', agg.physicalInSpecPct);
 
-            // Seluruh jam opsional: tampilkan aktivitas, bukan target wajib.
-            document.getElementById('gilingCompletenessTitle').innerText = 'Sampling Per Jam — Opsional';
-            document.getElementById('gilingCompletenessCaption').innerText = `${range.start} – ${range.end} · isi jam yang dilakukan saja; jam kosong tidak dianggap kurang.`;
-            document.getElementById('completenessBadge').innerText = `${periodData.length} sampling terdata`;
+            const activity = samplingActivity(data);
+            document.getElementById('gilingCompletenessTitle').innerText = 'Sampling Per Jam';
+            document.getElementById('gilingCompletenessCaption').innerText = `${range.start} – ${range.end} · mengikuti filter dan data yang diinput`;
+            document.getElementById('completenessBadge').innerText = `${activity.count} sampling terdata`;
             document.getElementById('gilingOptionalProgress').classList.add('hidden');
-            document.getElementById('completenessPercent').innerText = 'Opsional';
-            if (range.mode === 'daily') {
-                const count = qualityGroupSlots().filter(slot => periodData.some(item => recordBrak(item,'giling') === slot.brak && sameGroup(item.kelompok,slot.name))).length;
-                document.getElementById('kpiPeriodStatusLabel').innerText = 'Kelompok Terdata';
-                document.getElementById('kpiPeriodStatusSuffix').innerText = 'Kelompok';
-                document.getElementById('kpiKelompokDone').innerText = count;
-            } else {
-                document.getElementById('kpiPeriodStatusLabel').innerText = 'Hari Terdata';
-                document.getElementById('kpiPeriodStatusSuffix').innerText = 'Hari';
-                document.getElementById('kpiKelompokDone').innerText = new Set(periodData.map(item=>item.date)).size;
-            }
-            document.getElementById('kpiKelompokPending').innerText = 'Seluruh jam sampling opsional';
+            document.getElementById('completenessPercent').innerText = 'Terdata';
+            document.getElementById('kpiPeriodStatusLabel').innerText = range.mode === 'daily' ? 'Kelompok Terdata' : 'Hari Terdata';
+            document.getElementById('kpiPeriodStatusSuffix').innerText = range.mode === 'daily' ? 'Kelompok' : 'Hari';
+            document.getElementById('kpiKelompokDone').innerText = range.mode === 'daily' ? activity.groups : activity.days;
+            document.getElementById('kpiKelompokPending').innerText = `${activity.count} sampling terdata`;
             const matrixPanel = document.getElementById('kelompokMatrixPanel');
             matrixPanel.classList.toggle('hidden', range.mode !== 'daily');
-            if (range.mode === 'daily') renderKelompokMatrix(periodData);
+            if (range.mode === 'daily') renderKelompokMatrix(data);
             renderGilingPeriodTrend(data, range);
             renderWeightTrend(periodData, range);
             renderCharts(agg);
@@ -5241,7 +5241,7 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
                 const samplings = dayData.filter(d => recordBrak(d,'giling') === slot.brak && sameGroup(d.kelompok,slot.name));
                 const filled = GILING_HOURLY_SLOTS.filter(slot => samplings.some(item=>Number(item.sampling)===slot.id));
                 const badgeClass = filled.length ? 'bg-purple-950/40 border-purple-500/70 text-purple-200' : 'bg-slate-950/60 border-purple-900/60 text-slate-400';
-                const textStatus = filled.length ? `${filled.length} jam terdata` : 'Belum ada input (opsional)';
+                const textStatus = `${samplings.length} sampling terdata`;
                 const times = filled.map(slot=>gilingSamplingLabel(slot.id)).join(', ');
                 grid.innerHTML += `
                     <div class="p-2 rounded-xl border text-center transition-all ${badgeClass}">
@@ -6873,7 +6873,7 @@ window.QCSktOriginalPreview = (() => {
     sidebar.setAttribute('aria-label','Menu produksi SKT');
     sidebar.innerHTML = '<div class="skt-sidebar-heading"><h2>Menu Produksi SKT</h2><button id="skt-sidebar-close" type="button" aria-label="Sembunyikan menu produksi" title="Sembunyikan menu produksi"><span aria-hidden="true">‹</span></button></div>';
     document.body.appendChild(sidebar);
-    sidebar.insertAdjacentHTML('beforeend', '<footer id="sidebarVersion" class="pt-2 pb-1 text-center">\n            <div class="border-t border-purple-800/50 pt-4">\n                <p class="text-[11px] font-semibold tracking-wide text-purple-400/80">\n                    Developed @MT2026\n                    <span class="mx-1.5 text-purple-700">•</span>\n                    Last Version: <span class="font-black text-purple-300">v34</span>\n                    <span class="mx-1.5 text-purple-700">•</span>\n                    Updated 1 Desember 2026\n                </p>\n            </div>\n        </footer>');
+    sidebar.insertAdjacentHTML('beforeend', '<footer id="sidebarVersion" class="pt-2 pb-1 text-center">\n            <div class="border-t border-purple-800/50 pt-4">\n                <p class="text-[11px] font-semibold tracking-wide text-purple-400/80">\n                    Developed @MT2026\n                    <span class="mx-1.5 text-purple-700">•</span>\n                    Last Version: <span class="font-black text-purple-300">v35</span>\n                    <span class="mx-1.5 text-purple-700">•</span>\n                    Updated 1 Desember 2026\n                </p>\n            </div>\n        </footer>');
     const close = sidebar.querySelector('#skt-sidebar-close');
     document.body.classList.add('skt-sidebar-ready');
 
