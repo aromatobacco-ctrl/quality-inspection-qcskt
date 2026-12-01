@@ -1653,12 +1653,12 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
             </div>
         </section>
 
-        <!-- APP_VERSION: v35 | LAST_UPDATE: 1 Desember 2026 -->
+        <!-- APP_VERSION: v36 | LAST_UPDATE: 1 Desember 2026 -->
         
     </main>
 
     <footer id="dashboardFooter" aria-label="Informasi dashboard">
-        <div class="footer-inner"><span>PT Aroma Tobacco Internasional · Quality Monitoring SKT</span><span><strong>Developed @MT2026</strong> · Version: <strong>v35</strong> · 1 Desember 2026</span></div>
+        <div class="footer-inner"><span>PT Aroma Tobacco Internasional · Quality Monitoring SKT</span><span><strong>Developed @MT2026</strong> · Version: <strong>v36</strong> · 1 Desember 2026</span></div>
     </footer>
 
     <!-- ==================== MODAL EDIT BERAT SAMPLING ==================== -->
@@ -1736,7 +1736,7 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
                     </div>
                     <div>
                         <label class="block text-purple-300 font-medium mb-1">Sampling Ke & Waktu</label>
-                        <select id="inputSampling" required class="w-full bg-purple-950 border border-purple-700 rounded-xl px-3 py-2 text-white focus:outline-none focus:border-purple-400"><option value="">Pilih jam sampling</option><option value="5">07.00</option><option value="1">08.00</option><option value="6">09.00</option><option value="2">10.00</option><option value="7">11.00</option><option value="8">12.00</option><option value="3">13.00</option><option value="9">14.00</option><option value="4">15.00</option></select>
+                        <select id="inputSampling" onchange="rememberGilingSampling(this.value)" required class="w-full bg-purple-950 border border-purple-700 rounded-xl px-3 py-2 text-white focus:outline-none focus:border-purple-400"><option value="">Pilih jam sampling</option><option value="5">07.00</option><option value="1">08.00</option><option value="6">09.00</option><option value="2">10.00</option><option value="7">11.00</option><option value="8">12.00</option><option value="3">13.00</option><option value="9">14.00</option><option value="4">15.00</option></select>
                     </div>
                     <div>
                         <label class="block text-purple-300 font-medium mb-1">Jumlah Sampel (Batang)</label>
@@ -3049,6 +3049,25 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
             };
         }
 
+        const rememberedGilingSampling = new Map();
+        function gilingSamplingPreferenceKey() {
+            return 'qc_skt_last_giling_sampling_v1_' + String(currentUser?.id || 'local');
+        }
+        function rememberGilingSampling(value) {
+            // Editing an old inspection must not change the preferred time for new input.
+            if (document.getElementById('editRecordId').value) return;
+            const key = gilingSamplingPreferenceKey();
+            if (!GILING_HOURLY_SLOTS.some(slot => String(slot.id) === String(value))) return;
+            rememberedGilingSampling.set(key, String(value));
+            try { localStorage.setItem(key, String(value)); } catch (_) {}
+        }
+        function restoreGilingSampling() {
+            const key = gilingSamplingPreferenceKey();
+            let value = rememberedGilingSampling.get(key) || '';
+            if (!value) { try { value = localStorage.getItem(key) || ''; } catch (_) {} }
+            document.getElementById('inputSampling').value = GILING_HOURLY_SLOTS.some(slot => String(slot.id) === value) ? value : '';
+        }
+
         function openModalInput(editItem = null) {
             if (!ensureNotGuest(editItem ? 'mengedit data inspeksi' : 'menginput data inspeksi')) return;
             const modal = document.getElementById('modalInput');
@@ -3081,6 +3100,7 @@ body.dashboard-viewer .quality-magelang { display: none !important; }
                 document.getElementById('modalTitle').innerText = 'Form Input Quality Inspection SKT';
                 document.getElementById('editRecordId').value = '';
                 form.reset();
+                restoreGilingSampling();
                 const activeRange = getGilingFilterRange();
                 const today = getTodayString();
                 document.getElementById('inputDate').value = today >= activeRange.start && today <= activeRange.end ? today : activeRange.start;
@@ -6873,7 +6893,7 @@ window.QCSktOriginalPreview = (() => {
     sidebar.setAttribute('aria-label','Menu produksi SKT');
     sidebar.innerHTML = '<div class="skt-sidebar-heading"><h2>Menu Produksi SKT</h2><button id="skt-sidebar-close" type="button" aria-label="Sembunyikan menu produksi" title="Sembunyikan menu produksi"><span aria-hidden="true">‹</span></button></div>';
     document.body.appendChild(sidebar);
-    sidebar.insertAdjacentHTML('beforeend', '<footer id="sidebarVersion" class="pt-2 pb-1 text-center">\n            <div class="border-t border-purple-800/50 pt-4">\n                <p class="text-[11px] font-semibold tracking-wide text-purple-400/80">\n                    Developed @MT2026\n                    <span class="mx-1.5 text-purple-700">•</span>\n                    Last Version: <span class="font-black text-purple-300">v35</span>\n                    <span class="mx-1.5 text-purple-700">•</span>\n                    Updated 1 Desember 2026\n                </p>\n            </div>\n        </footer>');
+    sidebar.insertAdjacentHTML('beforeend', '<footer id="sidebarVersion" class="pt-2 pb-1 text-center">\n            <div class="border-t border-purple-800/50 pt-4">\n                <p class="text-[11px] font-semibold tracking-wide text-purple-400/80">\n                    Developed @MT2026\n                    <span class="mx-1.5 text-purple-700">•</span>\n                    Last Version: <span class="font-black text-purple-300">v36</span>\n                    <span class="mx-1.5 text-purple-700">•</span>\n                    Updated 1 Desember 2026\n                </p>\n            </div>\n        </footer>');
     const close = sidebar.querySelector('#skt-sidebar-close');
     document.body.classList.add('skt-sidebar-ready');
 
